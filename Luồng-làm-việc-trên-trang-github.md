@@ -30,6 +30,7 @@ Tạo Issue trên GitHub
 → merge vào main/develop
 → Close issue sau khi đã fix xong
 
+<img width="488" height="255" alt="image" src="https://github.com/user-attachments/assets/0ca9d7d8-fad3-4aa4-afd6-82fb18ba125d" />
 ---
 
 ## 📚 Quản lý tài liệu API
@@ -39,6 +40,8 @@ Mọi người nên viết API usage lên Wiki thay vì để rải rác trong c
 * Giúp tập trung tài liệu vào một nơi duy nhất
 * Tránh tình trạng bị phân tán hoặc mất theo branch
 
+<img width="365" height="176" alt="image" src="https://github.com/user-attachments/assets/6361a402-91b6-4ec0-950f-16b52f6d9ebd" />
+<img width="265" height="230" alt="image" src="https://github.com/user-attachments/assets/92cf2865-66fc-47bc-af14-49119b9b73fc" />
 ---
 
 ## 💬 Lợi ích
@@ -50,7 +53,5 @@ Mọi người nên viết API usage lên Wiki thay vì để rải rác trong c
 ---
 
 
-<img width="488" height="255" alt="image" src="https://github.com/user-attachments/assets/0ca9d7d8-fad3-4aa4-afd6-82fb18ba125d" />
-<img width="365" height="176" alt="image" src="https://github.com/user-attachments/assets/6361a402-91b6-4ec0-950f-16b52f6d9ebd" />
-<img width="265" height="230" alt="image" src="https://github.com/user-attachments/assets/92cf2865-66fc-47bc-af14-49119b9b73fc" />
+
 
