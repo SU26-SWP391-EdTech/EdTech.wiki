@@ -1,0 +1,54 @@
+---
+
+## ⚠️ Giao tiếp trong dự án
+
+Hạn chế trao đổi qua facebook vì tin nhắn dễ bị trôi, có vấn đề gì thì tạo request trên github
+
+
+---
+
+## 🔁 Luồng push code chuẩn
+
+Tạo nhánh mới
+→ code & commit
+→ push lên remote
+→ tạo Pull Request (PR)
+→ review (≥ 2 người comment & approve)
+→ Merge vào nhánh chính
+→ Xoá nhánh sau khi merge
+
+---
+
+## 🐛 Luồng xử lý bug
+
+Tạo Issue trên GitHub
+→ thảo luận / comment trực tiếp trong issue
+→ tạo branch fix từ issue
+→ sửa bug & commit
+→ tạo Pull Request
+→ review & approve
+→ merge vào main/develop
+→ Close issue sau khi đã fix xong
+
+---
+
+## 📚 Quản lý tài liệu API
+
+Mọi người nên viết API usage lên Wiki thay vì để rải rác trong các branch của repo
+
+* Giúp tập trung tài liệu vào một nơi duy nhất
+* Tránh tình trạng bị phân tán hoặc mất theo branch
+
+---
+
+## 💬 Lợi ích
+
+* PR & Issue hỗ trợ Markdown → viết format đẹp, dễ đọc hơn chat
+* Có thể upload ảnh, log, screenshot trực tiếp để debug
+* Toàn bộ lịch sử được lưu lại → dễ trace lại khi cần
+
+---
+
+
+<img width="488" height="255" alt="image" src="https://github.com/user-attachments/assets/0ca9d7d8-fad3-4aa4-afd6-82fb18ba125d" />
+<img width="465" height="176" alt="image" src="https://github.com/user-attachments/assets/6361a402-91b6-4ec0-950f-16b52f6d9ebd" />
