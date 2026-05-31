@@ -31,4 +31,4 @@
 
 Không tổ chức họp nhóm vào 22:00 hoặc muộn hơn.
 
-Lý do: Leader phải đi ngủ sớm 😴
+Lý do: Leader @tuserl phải đi ngủ sớm 😴
