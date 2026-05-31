@@ -285,3 +285,5 @@ No example and no description.
 * [ ] Route parameters documented
 * [ ] Response status documented
 * [ ] Swagger page loads correctly
+
+[For More Detail](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Checklist-Swagger-tr%C6%B0%E1%BB%9Bc-khi-t%E1%BA%A1o-Pull-Request-(PR))
