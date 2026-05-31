@@ -26,3 +26,9 @@
   * Khó theo dõi lịch sử trao đổi.
   * Khó tìm kiếm lại thông tin khi cần.
 * Ưu tiên sử dụng GitHub Issues, Pull Requests và Comments để lưu trữ thông tin tập trung và minh bạch.
+
+## 5. Không được họp vào 22:00
+
+Không tổ chức họp nhóm vào 22:00 hoặc muộn hơn.
+
+Lý do: Leader phải đi ngủ sớm 😴
