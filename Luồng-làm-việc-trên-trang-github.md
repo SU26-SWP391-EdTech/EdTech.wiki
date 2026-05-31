@@ -10,12 +10,13 @@ Hạn chế trao đổi qua facebook vì tin nhắn dễ bị trôi, có vấn �
 ## 🔁 Luồng push code chuẩn
 
 Tạo nhánh mới
-→ code & commit
-→ push lên remote
+→ commit & push lên remote
 → tạo Pull Request (PR)
-→ review (≥ 2 người comment & approve)
+→ review (tối thiểu 2 người comment & approve)
 → Merge vào nhánh chính
 → Xoá nhánh sau khi merge
+
+<img width="688" height="355" alt="image" src="https://github.com/user-attachments/assets/fc38915a-8575-4d42-8378-b4748e44415b" />
 
 ---
 
