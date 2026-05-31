@@ -16,6 +16,8 @@ Tạo nhánh mới
 → Merge vào nhánh chính
 → Xoá nhánh sau khi merge
 
+Lưu ý: Nếu muốn lưu lại nhánh để tham khảo hoặc phát triển riêng, hãy fork hoặc tạo nhánh mới từ nhánh đó trước khi nhánh gốc bị xoá.
+
 <img width="688" height="355" alt="image" src="https://github.com/user-attachments/assets/fc38915a-8575-4d42-8378-b4748e44415b" />
 
 ---
