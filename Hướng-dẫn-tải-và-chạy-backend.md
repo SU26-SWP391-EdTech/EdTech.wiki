@@ -1,4 +1,3 @@
-# Hướng dẫn tải và chạy backend
 ## Clone project về
 ```
 git clone https://github.com/SU26-SWP391-EdTech/EdTech.git
@@ -44,7 +43,7 @@ cp .env.example .env
 ```
 npm run start:dev
 ```
-# Trường hợp thay đổi biến môi trường của docker compose xong
+# Trường hợp thay đổi biến môi trường của docker-compose xong
 ## xóa volume để áp dụng cái mới
 ```
 docker compose down -v
