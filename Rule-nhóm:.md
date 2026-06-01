@@ -5,14 +5,14 @@
 
 ## 2. Xác nhận thông báo
 
-* Đối với các Issue có label **`announce`**, tất cả thành viên phải comment xác nhận đã đọc thông báo.
+* Đối với các Issue có label **`Announcement`**, tất cả thành viên phải comment xác nhận đã đọc thông báo.
 * Ví dụ:
 
   * `Đã đọc`
   * `Đã xem thông báo`
   * `Confirmed`
 
-## 3. Đóng Issue `announce`
+## 3. Đóng Issue `Announcement`
 
 * Người comment xác nhận cuối cùng có trách nhiệm kiểm tra xem tất cả thành viên đã xác nhận hay chưa.
 * Sau khi tất cả thành viên đã xác nhận, người đó sẽ tiến hành **close Issue**.
