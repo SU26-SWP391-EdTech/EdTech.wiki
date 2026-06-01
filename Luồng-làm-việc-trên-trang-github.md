@@ -22,9 +22,14 @@ Tạo nhánh mới
 
 Lưu ý: Nếu muốn lưu lại nhánh để tham khảo hoặc phát triển riêng, hãy fork hoặc tạo nhánh mới từ nhánh đó trước khi nhánh gốc bị xoá.
 
-[📌 Quy tắc cập nhật branch trước khi merge](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/%F0%9F%93%8C-Quy-t%E1%BA%AFc-c%E1%BA%ADp-nh%E1%BA%ADt-branch-tr%C6%B0%E1%BB%9Bc-khi-merge)
+
+[📌 Quy tắc cập nhật branch trước khi merge](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/%F0%9F%93%8C-Quy-t%E1%BA%AFc-c%E1%BA%ADp-nh%E1%BA%ADt-branch-tr%C6%B0%E1%BB%9Bc-khi-merge) 
+
+> Tất cả thành viên chuẩn bị merge PR vào `main` hoặc `develop` phải đọc.
 
 [📝 Quy tắc Commit & Branch](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/%F0%9F%93%9D-Quy-t%E1%BA%AFc-Commit-&-Branch)
+
+> Tất cả thành viên chuẩn bị commit, tạo branch hoặc xử lý bug phải đọc.
 
 ---
 
