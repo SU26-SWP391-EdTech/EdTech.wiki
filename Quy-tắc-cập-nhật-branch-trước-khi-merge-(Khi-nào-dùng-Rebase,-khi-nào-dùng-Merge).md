@@ -141,8 +141,8 @@ git rebase main
 
 ## Không được merge khi
 
-* ❌ Branch đang behind branch đích  [ (Xem thêm)](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Ki%E1%BB%83m-Tra-Branch-Ahead---Behind-Tr%C6%B0%E1%BB%9Bc-Khi-Merge)
-* ❌ Chưa resolve conflict
+* ❌ Branch đang behind branch đích  [ (xem thêm)](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Ki%E1%BB%83m-Tra-Branch-Ahead---Behind-Tr%C6%B0%E1%BB%9Bc-Khi-Merge)
+* ❌ Chưa resolve conflict [ (xem thêm)](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Resolve-Conflict-Tr%C6%B0%E1%BB%9Bc-Khi-Merge)
 * ❌ Chưa chạy test sau khi cập nhật branch
 * ❌ Pull Request chưa được review và approve theo quy định của dự án
 
