@@ -1,6 +1,6 @@
 [📖 Swagger API Documentation Guide](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Swagger-API-Documentation-Guide)
 
-> Tài liệu Swagger 
+
 
 ### 1. Kiểm tra endpoint mới
 
