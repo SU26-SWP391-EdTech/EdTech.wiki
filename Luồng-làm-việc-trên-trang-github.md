@@ -20,6 +20,49 @@ Lưu ý: Nếu muốn lưu lại nhánh để tham khảo hoặc phát triển r
 
 <img width="688" height="355" alt="image" src="https://github.com/user-attachments/assets/fc38915a-8575-4d42-8378-b4748e44415b" />
 
+
+### 📌 Quy tắc cập nhật branch trước khi merge
+
+Trước khi merge PR, branch cần được đồng bộ với phiên bản mới nhất của `main`.
+
+Có thể sử dụng một trong hai cách:
+
+**Merge**
+
+```bash
+git checkout main
+git pull origin main
+
+git checkout feature/my-feature
+git merge main
+```
+
+**Rebase (khuyến nghị cho branch cá nhân)**
+
+```bash
+git checkout main
+git pull origin main
+
+git checkout feature/my-feature
+git rebase main
+```
+
+Sau khi cập nhật:
+
+* Resolve conflict (nếu có)
+* Chạy test hoặc kiểm tra lại chức năng
+* Push lại branch lên GitHub
+* Chờ review cuối cùng trước khi merge
+
+**Khuyến nghị:**
+
+* Branch cá nhân → ưu tiên `rebase`
+* Branch nhiều người cùng làm → ưu tiên `merge`
+* Không rebase branch mà nhiều người đang cùng sử dụng nếu chưa thống nhất trong team
+
+Lưu ý: Nếu muốn lưu lại nhánh để tham khảo hoặc phát triển riêng, hãy fork hoặc tạo nhánh mới từ nhánh đó trước khi nhánh gốc bị xoá.
+
+
 ---
 
 ## 🐛 Luồng xử lý bug
@@ -35,6 +78,8 @@ Tạo Issue trên GitHub
 
 <img width="488" height="255" alt="image" src="https://github.com/user-attachments/assets/0ca9d7d8-fad3-4aa4-afd6-82fb18ba125d" />
 ---
+
+
 
 ## 📚 Quản lý tài liệu API
 
