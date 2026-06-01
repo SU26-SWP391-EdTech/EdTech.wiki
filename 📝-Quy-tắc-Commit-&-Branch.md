@@ -7,6 +7,8 @@ Mỗi chức năng, sửa lỗi hoặc thay đổi đáng kể nên được com
 * Dồn nhiều thay đổi không liên quan vào một commit duy nhất
 * Squash toàn bộ lịch sử làm việc thành 1 commit lớn chỉ vì thấy các commit trước đó "quá nhỏ"
 
+📖 [Squash là gì?](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Squash-trong-Git-l%C3%A0-vi%E1%BB%87c-g%E1%BB%99p-nhi%E1%BB%81u-commit-th%C3%A0nh-m%E1%BB%99t-commit-duy-nh%E1%BA%A5t)
+
 Lý do:
 
 * Dễ xác định nguyên nhân khi phát sinh lỗi
