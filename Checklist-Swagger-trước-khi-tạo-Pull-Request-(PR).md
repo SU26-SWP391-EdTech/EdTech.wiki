@@ -1,6 +1,7 @@
 [📖 Swagger API Documentation Guide](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Swagger-API-Documentation-Guide)
 
 
+## Checklist Swagger trước khi tạo Pull Request (PR)
 
 ### 1. Kiểm tra endpoint mới
 
