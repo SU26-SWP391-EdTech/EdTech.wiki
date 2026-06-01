@@ -31,6 +31,9 @@ Lưu ý: Nếu muốn lưu lại nhánh để tham khảo hoặc phát triển r
 
 > Tất cả thành viên chuẩn bị commit, tạo branch hoặc xử lý bug phải đọc.
 
+[Làm Tính Năng Mới Trong Khi Chờ Pull Request Được Review](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/L%C3%A0m-T%C3%ADnh-N%C4%83ng-M%E1%BB%9Bi-Trong-Khi-Ch%E1%BB%9D-Pull-Request-%C4%90%C6%B0%E1%BB%A3c-Review)
+
+> Tất cả thành viên chuẩn bị bắt đầu một công việc mới trong khi đang chờ Pull Request được review phải đọc.
 ---
 
 ## 🐛 Luồng xử lý bug
