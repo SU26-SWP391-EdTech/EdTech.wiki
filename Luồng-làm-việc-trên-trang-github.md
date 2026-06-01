@@ -39,7 +39,7 @@ Lưu ý: Nếu muốn lưu lại nhánh để tham khảo hoặc phát triển r
 
 > Tất cả thành viên có thay đổi API, Controller, DTO hoặc Endpoint trước khi tạo Pull Request phải đọc và hoàn thành checklist này.
 
-[📘 Quy tắc đặt tên Branch & Commit](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Git-Branch-&-Commit-Naming-Convention)
+[📘 Quy tắc đặt tên Branch & Commit](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/%F0%9F%93%98-Git-Branch-&-Commit-Naming-Convention)
 
 > Quy định chuẩn về cách đặt tên branch và viết commit message để đảm bảo codebase đồng bộ, dễ review và dễ trace lịch sử thay đổi.
 
