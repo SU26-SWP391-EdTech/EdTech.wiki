@@ -92,3 +92,9 @@ Nếu `feature-a` bị trì hoãn, cần sửa lớn hoặc bị từ chối, c�
 **Mặc định, mọi tính năng mới nên được tạo từ `develop`.**
 
 Chỉ tạo nhánh từ một nhánh tính năng khác khi thực sự cần sử dụng code chưa được merge của nhánh đó.
+
+---
+
+Xem thêm
+[Trường hợp có nhiều hơn 1 PR đang pending](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Khi-C%C3%B3-Pull-Request-Kh%C3%A1c-%C4%90%C6%B0%E1%BB%A3c-Merge-Tr%C6%B0%E1%BB%9Bc)
+> Xử Lý Nhiều Pull Request Đang Chờ Review
