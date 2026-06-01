@@ -37,4 +37,4 @@ Sau khi cập nhật:
 * Branch nhiều người cùng làm → ưu tiên `merge`
 * Không rebase branch mà nhiều người đang cùng sử dụng nếu chưa thống nhất trong team
 
-Lưu ý: Nếu muốn lưu lại nhánh để tham khảo hoặc phát triển riêng, hãy fork hoặc tạo nhánh mới từ nhánh đó trước khi nhánh gốc bị xoá.
+
