@@ -141,7 +141,7 @@ git rebase main
 
 ## Không được merge khi
 
-* ❌ Branch đang behind branch đích
+* ❌ Branch đang behind branch đích  [ (Xem thêm)](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/_new?wiki%5Bname%5D=_Sidebar)
 * ❌ Chưa resolve conflict
 * ❌ Chưa chạy test sau khi cập nhật branch
 * ❌ Pull Request chưa được review và approve theo quy định của dự án
