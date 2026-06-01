@@ -1,5 +1,5 @@
 
-[Nhánh develop đọc đây](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Quy-t%E1%BA%AFc-c%E1%BA%ADp-nh%E1%BA%ADt-branch-tr%C6%B0%E1%BB%9Bc-khi-merge-(Khi-n%C3%A0o-d%C3%B9ng-Rebase,-khi-n%C3%A0o-d%C3%B9ng-Merge))
+[Nhánh develop đọc đây](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Quy-t%E1%BA%AFc-c%E1%BA%ADp-nh%E1%BA%ADt-branch-tr%C6%B0%E1%BB%9Bc-khi-merge-(Khi-n%C3%A0o-d%C3%B9ng-Rebase,-khi-n%C3%A0o-d%C3%B9ng-Merge)#tr%C6%B0%E1%BB%9Dng-h%E1%BB%A3p-feature--dev))
 
 Trước khi merge PR, branch cần được đồng bộ với phiên bản mới nhất của `main`.
 
