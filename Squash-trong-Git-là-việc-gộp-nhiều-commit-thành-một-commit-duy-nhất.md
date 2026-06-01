@@ -131,3 +131,8 @@ forgot semicolon
 ```
 
 Nhưng thường họ sẽ giữ các commit có ý nghĩa nghiệp vụ riêng biệt thay vì gộp cả feature lớn thành một commit.
+
+
+```
+“các commit được gộp lại thành một commit” nên hiểu là: “khi đưa sang branch đích, Git tạo một commit mới đại diện cho tổng thay đổi của các commit đó”
+```
