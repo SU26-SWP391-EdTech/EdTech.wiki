@@ -45,9 +45,9 @@ Giúp team:
 ### Ví dụ:
 * `feat: add login page UI (#123)`
 * `fix: resolve null pointer error in auth service (#45)`
-* `refactor: simplify user service logic`
-* `docs: update API documentation`
-* `chore: update dependencies`
+* `refactor: simplify user service logic (#12)`
+* `docs: update API documentation (#111)`
+* `chore: update dependencies (#5)`
 
 ## 🔹 Các type phổ biến
 
