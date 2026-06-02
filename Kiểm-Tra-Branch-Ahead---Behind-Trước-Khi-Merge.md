@@ -1,3 +1,5 @@
+Xem thêm [Ahead Behind là gì](https://github.com/SU26-SWP391-EdTech/EdTech/wiki/Git-Ahead-and-Behind)
+
 ## Mục đích
 
 Trước khi merge Pull Request (PR), cần kiểm tra branch hiện tại có đang bị **behind** branch đích hay không.
