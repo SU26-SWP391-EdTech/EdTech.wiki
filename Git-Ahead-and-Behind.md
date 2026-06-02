@@ -1,3 +1,11 @@
+Bạn đã từng thấy dòng chữ này trên GitHub ở tab Code chưa?
+
+“This branch is [4 commits ahead of](https://github.com/SU26-SWP391-EdTech/EdTech/compare/main...view/users) and [6 commits behind](https://github.com/SU26-SWP391-EdTech/EdTech/compare/view/users...main) main.”
+
+<img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/89c19c07-4eec-4d59-8002-635b7d53d3d3" />
+
+# Vậy nó là gì?
+
 # Git: Ahead và Behind
 
 ## 🔵 Ahead (đi trước)
