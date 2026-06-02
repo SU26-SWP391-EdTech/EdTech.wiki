@@ -12,7 +12,7 @@ Giúp team:
 # 🌿 1. Quy tắc đặt tên Branch
 
 ## 🔹 Format chuẩn
-`type/issue-number-description`
+`type/<issue-number>-description`
 
 ### Ví dụ:
 * `feature/123-login-page`
@@ -83,7 +83,7 @@ Luôn gắn ID issue vào commit message để dễ dàng track trên hệ thố
 
 # 🚀 Tổng kết
 
-* **Branch format:** `type/issue-number-description`
-* **Commit format:** `type: short message`
+* **Branch format:** `type/<issue-number>-description`
+* **Commit format:** `type: short message (#<issue-number>)`
 
 > **Mục tiêu:** Clean - Traceable - Team-friendly
