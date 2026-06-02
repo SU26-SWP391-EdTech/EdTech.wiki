@@ -43,8 +43,8 @@ Giúp team:
 `type: short message (#<số issue nếu có>) `
 
 ### Ví dụ:
-* `feat: add login page UI`
-* `fix: resolve null pointer error in auth service`
+* `feat: add login page UI (#123)`
+* `fix: resolve null pointer error in auth service (#45)`
 * `refactor: simplify user service logic`
 * `docs: update API documentation`
 * `chore: update dependencies`
