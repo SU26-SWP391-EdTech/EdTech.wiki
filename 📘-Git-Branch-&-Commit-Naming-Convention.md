@@ -66,7 +66,7 @@ Giúp team:
 
 ---
 
-## 🔥 Best Practice - Bắt buộc phải có
+## 🔥 Best Practice
 
 ### 1. Link với Issue
 Luôn gắn ID issue vào commit message để dễ dàng track trên hệ thống quản lý (Jira/GitHub):
