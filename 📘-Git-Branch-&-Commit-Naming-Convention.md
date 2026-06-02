@@ -40,7 +40,7 @@ Giúp team:
 # 💬 2. Git Commit Message Best Practices
 
 ## 🔹 Format chuẩn
-`type: short message`
+`type: short message (#<số issue nếu có>) `
 
 ### Ví dụ:
 * `feat: add login page UI`
