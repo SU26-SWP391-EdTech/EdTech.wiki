@@ -46,6 +46,9 @@ git merge dev
 ### Cách 2: Rebase
 
 ```bash
+git checkout dev
+git pull origin dev
+
 git checkout feature/login
 git rebase dev
 ```
@@ -78,6 +81,9 @@ git merge main
 ### Cách 2: Rebase
 
 ```bash
+git checkout main
+git pull origin main
+
 git checkout dev
 git rebase main
 ```
